@@ -1,0 +1,10 @@
+<resources>
+    <style name="ImdeeLaunch" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#055943</item>
+        <item name="android:statusBarColor">#055943</item>
+        <item name="android:navigationBarColor">#055943</item>
+        <item name="android:windowSplashScreenBackground">#055943</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/icon</item>
+        <item name="android:windowNoTitle">true</item>
+    </style>
+</resources>

@@ -1,0 +1,53 @@
+{
+  "name": "imdee",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "dev": "next dev --webpack",
+    "build": "next build --webpack",
+    "build:apk": "node android/build.mjs",
+    "test:apk": "node tests/android.mjs",
+    "check:env": "node scripts/env.mjs",
+    "prestart": "npm run check:env",
+    "test:pg": "node tests/postgres.mjs",
+    "start": "next start",
+    "check": "tsc --noEmit",
+    "test": "node tests/sql.mjs && node tests/regression.mjs",
+    "test:pwa": "node tests/browser-server.mjs pwa",
+    "test:pwa:build": "node tests/browser-server.mjs pwa-build",
+    "test:flow": "node tests/browser-server.mjs flow",
+    "test:motion": "node tests/browser-server.mjs motion"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "private": true,
+  "dependencies": {
+    "@fontsource/noto-sans-thai": "^5.3.1",
+    "@line/liff": "^2.32.1",
+    "@supabase/supabase-js": "^2.121.0",
+    "lucide-react": "^1.95.0",
+    "next": "^16.5.3",
+    "promptpay-qr": "^0.5.0",
+    "qrcode": "^1.5.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sharp": "^0.35.6"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.6.4",
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "@types/qrcode": "^1.5.6",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "autoprefixer": "^10.7.1",
+    "embedded-postgres": "^17.12.0-beta.19",
+    "esbuild": "^0.28.2",
+    "pg": "^8.23.1",
+    "postcss": "^8.5.35",
+    "prettier": "^3.10.3",
+    "tailwindcss": "^3.4.19",
+    "typescript": "^5.9.3"
+  }
+}

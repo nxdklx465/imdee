@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>อิ่มดี · รุ่นทดลอง</title>
+  <link rel="stylesheet" href="/app.css">
+  <script defer src="/app.js"></script>
+</head>
+<body>
+  <!-- symbols -->
+  <div id="launch" role="status">
+    <div class="orb"></div><div class="orb lower"></div>
+    <div class="intro">
+      <div class="launch-mark">
+        <svg viewBox="0 0 44 46" aria-hidden="true"><use href="#i-logo"/></svg>
+        <i></i><i></i><i></i>
+      </div>
+      <h1>อิ่มดี</h1><p>อิ่มอร่อยไปด้วยกัน ลดอาหารเหลือ</p>
+    </div>
+    <div class="boot-status"><span class="loader"><b></b><b></b><b></b></span><span id="boot-text">กำลังเตรียมถุงใกล้คุณ</span>
+      <button id="retry" hidden>ลองอีกครั้ง</button>
+    </div>
+  </div>
+  <div id="app" class="max-w-md mx-auto min-h-screen bg-gray-50" inert></div>
+  <dialog class="sheet" aria-label="ตัวเลือก"></dialog>
+  <div id="toast" role="status"></div>
+</body></html>
