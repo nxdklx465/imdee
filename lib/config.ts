@@ -1,6 +1,4 @@
-export const demo =
-  process.env.NODE_ENV === "development" &&
-  process.env.NEXT_PUBLIC_DEV_BYPASS_LIFF === "true";
+export const demo = process.env.NEXT_PUBLIC_DEV_BYPASS_LIFF === "true";
 export const zones = ["รอบ ม.ศิลปากร", "องค์พระปฐมเจดีย์", "ถนนทรงพล"];
 export const money = (value: number) =>
   "฿" + value.toLocaleString("th-TH", { maximumFractionDigits: 2 });
